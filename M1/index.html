@@ -1,25 +1,39 @@
 <!DOCTYPE html>
-<html lang="es" data-theme="censo">
+<html lang="es">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Curso Visualizador Geográfico Censo 2024</title>
+  <title>Curso</title>
   <link rel="stylesheet" href="tokens.css">
   <link rel="stylesheet" href="player.css">
+  <link rel="stylesheet" href="lecciones.css">
 </head>
-<body>
+<body class="formato-lecciones">
   <div id="app">
-    <header id="barra-superior">
-      <button id="btn-menu" aria-label="Abrir índice del curso" title="Índice">☰</button>
-      <div id="titulo-curso"></div>
-      <div id="progreso-wrap" title="Progreso del curso">
-        <div id="progreso-barra"><div id="progreso-relleno"></div></div>
-        <span id="progreso-texto">0%</span>
-      </div>
-    </header>
     <div id="cuerpo">
-      <nav id="indice" aria-label="Índice del curso"></nav>
-      <main id="escenario" tabindex="-1"></main>
+      <nav id="indice-lecciones" aria-label="Lecciones del módulo">
+        <div id="portada">
+          <button id="btn-cerrar-indice" aria-label="Cerrar la lista de lecciones">✕</button>
+          <div id="logos-portada">
+            <img class="logo-ine" src="media/logo-ine-blanco.png" alt="Instituto Nacional de Estadísticas">
+            <img class="logo-censo" src="media/logo-censo-blanco.png" alt="Censo de Población y Vivienda 2024">
+          </div>
+          <div id="titulo-curso"></div>
+          <div id="avance">
+            <div id="avance-barra" aria-hidden="true"><div id="avance-relleno"></div></div>
+            <span id="avance-texto"></span>
+          </div>
+          <span id="marcador" aria-live="polite" title="Puntaje del módulo"></span>
+        </div>
+        <ol id="lista-lecciones"></ol>
+      </nav>
+      <div id="velo" hidden></div>
+      <div id="contenido">
+        <div id="barra-leccion">
+          <button id="btn-menu" aria-controls="indice-lecciones" aria-expanded="true" aria-label="Lista de lecciones">☰</button>
+        </div>
+        <main id="escenario" tabindex="-1"></main>
+      </div>
     </div>
     <footer id="barra-inferior">
       <button id="btn-anterior" class="btn btn-secundario">← Anterior</button>
@@ -29,6 +43,6 @@
   </div>
   <script src="contenido.js"></script>
   <script src="scorm-api.js"></script>
-  <script src="player.js"></script>
+  <script src="lecciones.js"></script>
 </body>
 </html>

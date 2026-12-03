@@ -1,0 +1,168 @@
+/* Motor de lecciones (plantillas/scorm-lecciones/) — 09-10-2026 (D4).
+   Panel izquierdo del piloto D3 (portada azul con logos, avance y puntaje; lista de lecciones con ✓)
+   y zona central y pie del motor de los cursos: #app en columna con #cuerpo (panel y contenido) y
+   #barra-inferior, como en plantillas/scorm-player/index.html. La letra, el ancho de lectura, las
+   tarjetas, los botones y el pie son los de player.css (sin modificar), que se carga antes, después
+   de tokens.css (del curso). Sección 1: estilos de las mecánicas del piloto, que en el formato A
+   vivían en su tokens.css. Sección 2: la carcasa.
+   --c-azul-claro y --c-azul-medio son tokens de Redatam: llevan respaldo en --c-azul porque los
+   tokens de censo2024 y visualizador no definen el primero. */
+
+/* ---------- 1. Mecánicas (tokens.css del piloto A, líneas 165-209) ---------- */
+#marcador { font-size: 13px; font-weight: 700; white-space: nowrap; padding: 3px 10px;
+  border: 1px solid rgba(255,255,255,.4); border-radius: 14px; background: rgba(255,255,255,.12); }
+.actividad.reto { border-top: 5px solid var(--c-azul-claro, var(--c-azul)); }
+.reto-etiqueta { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .06em;
+  text-transform: uppercase; color: var(--c-azul-medio, var(--c-azul)); margin-bottom: 8px; }
+.pantalla figure.reto-imagen { margin: 0 0 12px; }
+.reto .opcion.correcta::before { content: "✔ "; font-weight: 800; }
+.reto .opcion.incorrecta::before { content: "✘ "; font-weight: 800; }
+.reto [role=status]:focus { outline: none; }
+/* En tarjeta blanca: el fondo de lectura es gris (en A y D era blanco y el desplegable iba en gris). */
+.pantalla details { background: var(--c-blanco); border: 1px solid var(--c-borde); border-radius: var(--radio);
+  box-shadow: var(--sombra); padding: 10px 14px; margin: 16px 0; }
+.pantalla details summary { cursor: pointer; font-weight: 700; color: var(--c-azul-medio, var(--c-azul)); }
+.pantalla details summary:focus-visible { outline: 3px solid var(--c-azul); outline-offset: 2px; }
+.pantalla details[open] summary { margin-bottom: 8px; }
+.tl-botones { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 14px; }
+.tl-boton[aria-pressed="true"] { background: var(--c-azul); color: #fff; }
+.tl-tabla { border-collapse: collapse; width: 100%; max-width: 520px; font-size: 15px; }
+.tl-tabla caption { text-align: left; font-size: 12.5px; color: var(--c-texto-suave); padding-bottom: 6px; }
+.tl-tabla th, .tl-tabla td { border: 1px solid var(--c-borde); padding: 8px 12px; }
+.tl-tabla thead th { background: var(--c-azul-medio, var(--c-azul)); color: #fff; }
+.tl-tabla tbody th { text-align: left; background: var(--c-fondo); }
+.tl-tabla td { text-align: right; font-variant-numeric: tabular-nums; }
+.tl-tabla tbody tr:last-child th, .tl-tabla tbody tr:last-child td, .tl-tabla td:last-child { font-weight: 700; }
+.tl-tabla td.tl-foco { outline: 3px solid var(--c-azul); outline-offset: -3px; background: #E8EEFB; font-weight: 800; }
+.tl-frase { margin-top: 12px; padding: 12px 14px; border-left: 5px solid var(--c-azul);
+  background: var(--c-fondo); border-radius: 0 10px 10px 0; }
+.esc-nivel + .esc-nivel { margin-top: 18px; padding-top: 14px; border-top: 1px dashed var(--c-borde); }
+.escenario .opcion.elegida::before { content: "Tu elección: "; font-weight: 800; }
+.esc-cierre:focus, .esc-nivel .act-instruccion:focus { outline: 3px solid var(--c-azul); outline-offset: 2px; }
+.esc-otras li { margin: 6px 0; font-size: 14px; }
+:root { --c-oro: #F2C94C; --c-plata: #D9DDE3; --c-bronce: #E0A878; }
+.cierre-puntaje { text-align: center; }
+.insignia { display: flex; flex-direction: column; align-items: center; justify-content: center;
+  width: 170px; height: 170px; border-radius: 50%; border: 6px solid var(--c-azul);
+  color: var(--c-texto); margin: 4px auto 12px; padding: 14px; }
+.insignia-oro { background: var(--c-oro); }
+.insignia-plata { background: var(--c-plata); }
+.insignia-bronce { background: var(--c-bronce); }
+.insignia-nombre { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; }
+.insignia-texto { font-size: 17px; font-weight: 800; line-height: 1.2; margin-top: 6px; }
+.cierre-puntaje .puntaje { font-size: 28px; font-weight: 800; color: var(--c-azul); }
+.pantalla ul.cierre-pendientes { list-style: none; margin: 8px 0 0; padding: 0; }
+.btn-enlace { background: none; border: none; padding: 4px 0; font: inherit; color: var(--c-azul);
+  font-weight: 600; text-decoration: underline; cursor: pointer; }
+.btn-enlace:focus-visible { outline: 3px solid var(--c-azul); outline-offset: 2px; }
+
+/* ---------- 2. Carcasa: panel de D3, zona central y pie del motor ---------- */
+/* #app es la columna de player.css (#cuerpo arriba, #barra-inferior abajo) y #cuerpo, su fila. El
+   body también va en columna: el aviso «Vista previa sin LMS» se inserta antes de #app y, con #app
+   al 100 % de alto, empujaba el pie fuera de la ventana. */
+.formato-lecciones { display: flex; flex-direction: column; }
+.formato-lecciones #app { height: auto; min-height: 0; flex: 1 1 auto; }
+
+/* Barra lateral: portada en el azul plano del motor (el de su barra superior), con los logos, la
+   barra de progreso y el marcador, y la lista de lecciones sobre el gris claro. Toma el alto de
+   #cuerpo y se desplaza sola. */
+#indice-lecciones { width: 320px; flex: 0 0 320px; min-height: 0; overflow-y: auto; display: flex;
+  flex-direction: column; background: var(--c-fondo); border-right: 1px solid var(--c-borde); }
+#app.indice-cerrado #indice-lecciones { display: none; }
+#portada { position: relative; flex: 0 0 auto; padding: 24px 20px 20px; color: #fff; background: var(--c-azul); }
+/* Logos en blanco con fondo transparente: sobre un fondo que no es blanco, la identidad gráfica pide
+   el logo blanco (pipeline/censo2024/06_montaje/propuesta_montaje_moodle.md). INE primero. */
+#logos-portada { display: flex; align-items: center; gap: 18px; margin: 0 0 18px; }
+#logos-portada img { display: block; height: 40px; width: auto; }
+/* El INE es un marco cuadrado de trazo fino: a la misma altura se ve menor que el logotipo de Censo.
+   46 px respeta la proporción de la composición original (110 y 97 px). */
+#logos-portada .logo-ine { height: 46px; }
+.formato-lecciones #titulo-curso { font-size: 20px; font-weight: 700; line-height: 1.25; white-space: normal;
+  overflow: visible; color: #fff; margin: 0 0 18px; padding-right: 40px; }
+#avance-barra { height: 10px; background: rgba(255, 255, 255, .25); border-radius: 6px; overflow: hidden; }
+#avance-relleno { height: 100%; width: 0; background: var(--c-amarillo); border-radius: 6px; transition: width .4s; }
+#avance-texto { display: block; margin: 8px 0 14px; font-size: 12px; font-weight: 700; }
+#portada #marcador { display: inline-block; }
+#portada #marcador[hidden] { display: none; }
+#btn-cerrar-indice { display: none; position: absolute; top: 10px; right: 10px; width: 36px; height: 36px;
+  border: 1px solid rgba(255, 255, 255, .4); border-radius: 8px; background: none; color: #fff;
+  font: inherit; font-size: 18px; line-height: 1; cursor: pointer; }
+#btn-cerrar-indice:hover { background: rgba(255, 255, 255, .15); }
+#btn-cerrar-indice:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+
+#lista-lecciones { list-style: none; margin: 0; padding: 8px 0 24px; }
+.leccion { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; align-items: center;
+  width: 100%; text-align: left; background: none; border: 0; border-left: 3px solid transparent;
+  padding: 11px 16px 11px 19px; font: inherit; color: var(--c-texto); cursor: pointer; }
+.leccion:hover { background: var(--c-blanco); }
+.leccion[aria-current="page"] { border-left-color: var(--c-azul); background: var(--c-blanco); }
+.leccion[aria-current="page"] .leccion-titulo { font-weight: 700; }
+.leccion:focus-visible { outline: 3px solid var(--c-azul); outline-offset: -3px; }
+.leccion-titulo { grid-column: 1; grid-row: 1; font-size: 15px; line-height: 1.35; }
+.leccion-tipo { grid-column: 1; grid-row: 2; font-size: 12.5px; color: var(--c-texto-suave); margin-top: 3px; }
+/* El círculo vacío se tiene que ver (1.4.11, ≥ 3:1 sobre el gris): --c-azul-claro da 3,6:1; --c-borde, 1,2:1. */
+.leccion-marca { grid-column: 2; grid-row: 1 / span 2; width: 24px; height: 24px; border-radius: 50%;
+  border: 2px solid var(--c-azul-claro, var(--c-azul)); background: var(--c-blanco); display: flex; align-items: center;
+  justify-content: center; font-size: 14px; font-weight: 700; color: #fff; }
+.leccion.completada .leccion-marca { background: var(--c-correcto); border-color: var(--c-correcto); }
+/* Grupos por módulo (cursos de más de un módulo), como .ind-modulo del motor de los cursos. */
+#lista-lecciones .grupo-modulo { margin: 0; }
+#lista-lecciones .grupo-modulo ol { list-style: none; margin: 0; padding: 0; }
+.grupo-titulo { display: flex; align-items: center; gap: 8px; margin: 0; padding: 14px 16px 4px 19px; font-size: 11px;
+  font-weight: 700; letter-spacing: .06em; text-transform: uppercase; color: var(--c-texto-suave); }
+.grupo-titulo .punto { width: 10px; height: 10px; border-radius: 50%; flex: 0 0 auto; }
+
+/* Avisos de autoría (tipo no disponible, actividad incompleta, lección vacía): rojo del motor, no del
+   curso. Censo no define .aviso y el aviso salía sin color. */
+.formato-lecciones .aviso-tipo { background: #fdeeee; border-left: 6px solid #B12020; border-radius: 0 10px 10px 0;
+  padding: 12px 16px; margin: 16px 0; color: var(--c-texto); }
+.formato-lecciones .aviso-tipo p { margin: 0; }
+
+/* Zona central: la del motor de los cursos. El gris claro, el ancho de lectura (860 px), la letra y
+   las tarjetas blancas de actividades, retos y figuras vienen de player.css y de tokens.css, sin
+   cambios; la lectura (el html del curso) va sin caja. Aquí solo se agrega ☰ sobre el contenido. */
+#contenido { flex: 1 1 auto; min-width: 0; min-height: 0; display: flex; flex-direction: column;
+  background: var(--c-fondo); }
+#barra-leccion { flex: 0 0 auto; padding: 10px 14px 0; }
+.formato-lecciones #btn-menu { background: none; border: 1px solid transparent; color: var(--c-azul);
+  font-size: 22px; line-height: 1; border-radius: 8px; padding: 6px 10px; cursor: pointer; }
+.formato-lecciones #btn-menu:hover { background: var(--c-blanco); border-color: var(--c-borde); }
+.formato-lecciones #btn-menu:focus-visible { outline: 3px solid var(--c-azul); outline-offset: 2px; }
+/* Una captura o una tabla ancha no desbordan la columna en celular. */
+.formato-lecciones .lectura img { max-width: 100%; height: auto; }
+.formato-lecciones .lectura table { max-width: 100%; }
+
+/* Reto pendiente: el aviso en su tarjeta (p, por eso gana a «.pantalla p») y Siguiente bloqueado
+   con aria-disabled, en gris sólido. No con opacity, como .btn:disabled de player.css: este botón
+   sigue enfocable y opacity atenuaría también su anillo de foco (revisión final de D4). */
+.pantalla p.reto-espera { margin: 12px 0 0; font-size: 14px; color: var(--c-texto-suave); }
+#btn-siguiente[aria-disabled="true"],
+#btn-siguiente[aria-disabled="true"]:hover { background: var(--c-texto-suave); color: #fff; cursor: not-allowed; }
+#btn-anterior:focus-visible, #btn-siguiente:focus-visible { outline: 3px solid var(--c-azul); outline-offset: 3px; }
+.cierre-puntaje .cierre-faltan { max-width: 34rem; margin: 12px auto; }
+/* v2 (14-11-2026), cambio 3: preguntas falladas del examen, dentro del resumen (centrado en
+   player.css). A la izquierda para leer la lista; texto del curso sobre el rosado o verde claro de
+   .resultado-examen (AA). Se quita junto con preguntasFalladas() de lecciones.js. */
+.resultado-examen .examen-falladas { text-align: left; max-width: 40rem; margin: 14px auto 0; padding-top: 12px;
+  border-top: 1px solid var(--c-borde); color: var(--c-texto); font-size: 14.5px; }
+.resultado-examen .examen-falladas ul { margin: 6px 0 8px; padding-left: 20px; }
+.resultado-examen .examen-falladas li { margin: 4px 0; }
+
+/* ---------- Pantalla angosta: la lista se abre encima, con un velo que la cierra ---------- */
+#velo { display: none; }
+@media (max-width: 860px) {
+  /* Anclada arriba y abajo a la ventana (no 100vh: en Safari la última lección quedaba bajo la
+     barra del navegador). Tapa también el pie: con la lista abierta, el pie no se opera. */
+  #indice-lecciones { position: fixed; top: 0; bottom: 0; left: 0; z-index: 30; width: min(320px, 88vw);
+    box-shadow: 4px 0 18px rgba(0, 0, 0, .18); }
+  #btn-cerrar-indice { display: block; }
+  #velo:not([hidden]) { display: block; position: fixed; top: 0; left: 0; right: 0; bottom: 0; z-index: 25;
+    background: rgba(15, 34, 79, .35); }
+  /* Emparejar: en celular no caben frase y lista lado a lado; la lista va debajo, a todo el ancho
+     (con max-width: 46vw de player.css cortaba «Porcentaje por columna»). */
+  .formato-lecciones .pareja { grid-template-columns: 1fr; gap: 6px; }
+  .formato-lecciones .pareja select { max-width: none; width: 100%; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .formato-lecciones .pantalla, #avance-relleno { animation: none; transition: none; }
+}

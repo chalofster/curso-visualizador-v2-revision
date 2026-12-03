@@ -8,9 +8,9 @@
   <metadata><schema>ADL SCORM</schema><schemaversion>1.2</schemaversion></metadata>
   <organizations default="ORG-1">
     <organization identifier="ORG-1">
-      <title>Curso Visualizador Geográfico Censo 2024 · M4 — ¿Cómo mido o delimito un área?</title>
+      <title>Curso Visualizador Geográfico Censo 2024 · M4: ¿Cómo selecciono, mido o delimito un área?</title>
       <item identifier="ITEM-1" identifierref="RES-1" isvisible="true">
-        <title>Curso Visualizador Geográfico Censo 2024 · M4 — ¿Cómo mido o delimito un área?</title>
+        <title>Curso Visualizador Geográfico Censo 2024 · M4: ¿Cómo selecciono, mido o delimito un área?</title>
         <adlcp:masteryscore>60</adlcp:masteryscore>
       </item>
     </organization>
@@ -33,8 +33,11 @@
       <file href="contenido.js"/>
       <file href="imsmanifest.xml"/>
       <file href="index.html"/>
+      <file href="lecciones.css"/>
+      <file href="lecciones.js"/>
+      <file href="media/logo-censo-blanco.png"/>
+      <file href="media/logo-ine-blanco.png"/>
       <file href="player.css"/>
-      <file href="player.js"/>
       <file href="scorm-api.js"/>
       <file href="tokens.css"/>
     </resource>

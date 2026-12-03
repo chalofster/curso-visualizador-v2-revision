@@ -1,34 +1,34 @@
 WEBVTT
 
 1
-00:00:00.000 --> 00:00:10.745
-Tres zonas: a la izquierda eliges qué mirar, al centro está el mapa, y a la derecha aparecen los detalles del territorio. Los paneles se cierran sin perder lo elegido.
+00:00:00.000 --> 00:00:11.122
+Tres zonas: a la izquierda se elige qué mirar; al centro, el mapa, y a la derecha, los detalles del territorio. Los paneles se cierran sin perder lo elegido.
 
 2
-00:00:11.145 --> 00:00:19.951
-Todo parte por la temática. Si no sabes en cuál está lo que buscas, la lupa busca indicadores en todas. Si lo sabes, ábrela en el menú de arriba.
+00:00:11.522 --> 00:00:21.113
+Todo comienza por la temática. Si no sabe dónde está lo que busca, la lupa busca indicadores en todas; si lo sabe, use el menú superior.
 
 3
-00:00:20.351 --> 00:00:24.444
+00:00:21.513 --> 00:00:25.606
 Después, el indicador. Al elegirlo, el mapa se activa.
 
 4
-00:00:25.169 --> 00:00:32.054
-Recién ahora, el territorio. Elige la región: el mapa se acerca a ella.
+00:00:26.120 --> 00:00:31.381
+A continuación, el territorio. Elija la región: el mapa se acerca a ella.
 
 5
-00:00:32.454 --> 00:00:39.066
-Escribe tu comuna en este campo y márcala en la lista. Ojo: acá se buscan comunas, no indicadores.
+00:00:31.780 --> 00:00:39.507
+Escriba su comuna en este campo y márquela en la lista. Importante: este campo busca comunas, no indicadores.
 
 6
-00:00:40.059 --> 00:00:47.936
-Falta la escala. En automático, esta comuna queda de un solo color. Elige Zonas y Localidades.
+00:00:39.908 --> 00:00:46.728
+Falta la escala. En automático, esta comuna queda de un solo color. Elija Zonas y Localidades.
 
 7
-00:00:48.336 --> 00:00:56.115
-Acércate a la ciudad: ahí aparecen las diferencias. Ese nivel queda fijo hasta que te alejes. Si quieres, acota por tipo de área.
+00:00:47.128 --> 00:00:57.031
+Al acercarse a la ciudad aparecen las diferencias. El nivel de zonas queda fijo hasta alejarse bajo el zoom doce. Puede acotar por tipo de área.
 
 8
-00:00:59.395 --> 00:01:11.730
-Listo. El color muestra la magnitud; con un clic en una zona, el panel de la derecha te da el valor exacto. El mismo dato admite muchos mapas: el color depende de decisiones que puedes cambiar.
+00:00:57.431 --> 00:01:08.857
+Listo. El color muestra la magnitud; un clic en una zona da el valor exacto en el panel derecho. Un mismo dato admite muchos mapas: el color depende de decisiones que se pueden cambiar.
 

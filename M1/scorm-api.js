@@ -66,7 +66,15 @@
     },
     leerAvance: function () { return this.get("cmi.suspend_data"); },
     marcarIncompleto: function () { this.set("cmi.core.lesson_status", "incomplete"); this.commit(); },
-    marcarCompleto: function () { this.set("cmi.core.lesson_status", "completed"); this.commit(); },
+    /* Piloto didáctico: el módulo no es evaluación. Se informa la nota (0-100) y "completed",
+       sin passed/failed. */
+    reportarCompletado: function (puntaje) {
+      this.set("cmi.core.score.min", "0");
+      this.set("cmi.core.score.max", "100");
+      this.set("cmi.core.score.raw", String(Math.round(puntaje)));
+      this.set("cmi.core.lesson_status", "completed");
+      this.commit();
+    },
     reportarNota: function (puntaje, aprobado) {
       this.set("cmi.core.score.min", "0");
       this.set("cmi.core.score.max", "100");
