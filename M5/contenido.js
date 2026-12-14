@@ -258,7 +258,7 @@ const CONTENIDO = {
     "<tr><td>¿Cómo selecciono, mido o delimito un área?</td><td>Presentar lo medido como referencia</td></tr>" +
     "<tr><td>¿Cómo descargo los datos y el mapa?</td><td>Contar filas y citar fuente, universo y decisiones</td></tr>" +
     "</tbody></table></div>" +
-    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Manzana:</strong> «la unidad geográfica básica con fines estadísticos que conforman zonas censales en áreas urbanas y aldeas en el ámbito rural, contiene un grupo de viviendas contiguas o separadas, edificios, establecimientos y/o predios, delimitados por rasgos geográficos, culturales y naturales». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Entidad rural:</strong> «un asentamiento humano con población menor o igual a 1.000 habitantes, o entre 1.001 y 2.000 habitantes donde más del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>«Indeterminada»:</strong> cuando una entidad rural se agrupa por este resguardo, su categoría pasa a «Indeterminada» y su nombre a «INDETERMINADA»; si la agrupación junta entidades de localidades distintas, se crea una localidad indeterminada. <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Nota técnica 5, p. 6</a> y <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=8' target='_blank' rel='noopener' style='color:var(--c-azul)'>p. 8</a></p></div></details>" },
+    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Manzana:</strong> «la unidad geográfica básica con fines estadísticos que conforman zonas censales en áreas urbanas y aldeas en el ámbito rural, contiene un grupo de viviendas contiguas o separadas, edificios, establecimientos y/o predios, delimitados por rasgos geográficos, culturales y naturales». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Entidad rural:</strong> «un asentamiento humano con población menor o igual a 1.000 habitantes, o entre 1.001 y 2.000 habitantes donde más del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Indeterminación geográfica:</strong> «la agrupación de datos espaciales, comenzando por las unidades territoriales de menor tamaño (entidades de población rural, manzanas urbanas o manzanas de aldea) y avanzando hacia niveles superiores de la división geográfica censal, con el fin de resguardar la confidencialidad de los datos en aquellas unidades con riesgo de identificación». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=8' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 8</a></p></div></details>" },
 
 { modulo: 1, tipo: "vf", titulo: "Práctica: antes de usar el archivo",
   html: "<p>Práctica sin nota. Seis afirmaciones sobre lo que traen las salidas del visualizador y cómo se citan. Decida si cada una es verdadera o falsa: al responder, aparece la explicación. Después viene el ejercicio evaluado.</p>",
@@ -278,56 +278,34 @@ const CONTENIDO = {
   ] },
 
 { modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: lo que se encuentra al abrir el archivo",
-  html: "<p>Ocho cosas que se pueden encontrar al descargar datos del visualizador y abrirlos. Para cada una, elija lo que significa o lo que hay que hacer. Este ejercicio es la evaluación del módulo.</p>",
+  html: "<p>Cinco cosas que se pueden encontrar al descargar datos del visualizador y abrirlos. Elija una alternativa en cada una.</p>" +
+    "<p>Este ejercicio es la evaluación del módulo: se aprueba con tres respuestas correctas.</p>",
   preguntas: [
-    { t: "La región tiene 38 comunas y el CSV trae 36 filas de datos",
+    { t: "Se necesitan dos temáticas en el mismo CSV, y la flecha de descarga solo ofrece la temática activa. ¿Qué se hace?",
       opciones: [
-        { t: "Importarlo desde la pestaña «Datos», con el punto y coma como delimitador" },
-        { t: "Trae lo que estaba en pantalla: alejarse y descargarlo de nuevo, o decirlo en la nota", ok: true },
-        { t: "Es un dato protegido: no contarlo como cero y decirlo en la nota" },
-        { t: "Escribir en el texto si son porcentajes o personas" } ] },
-    { t: "Todo quedó en la primera columna, separado por punto y coma",
+        { t: "Se usa «Exportar mapa como PNG»" },
+        { t: "Se presiona «Agregar temáticas», se marcan y se descarga", ok: true },
+        { t: "Se abre la ficha territorial" } ] },
+    { t: "El mapa exportado en «% Relativo» y en «# Absoluto» tiene el mismo título. ¿Qué corresponde?",
       opciones: [
-        { t: "Darle a la columna el formato «Número», con 0 decimales" },
-        { t: "Es un porcentaje: el signo está en el nombre de la columna" },
-        { t: "Presionar «Agregar temáticas», marcarlas y descargar" },
-        { t: "Importarlo desde la pestaña «Datos», con el punto y coma como delimitador", ok: true } ] },
-    { t: "El código de manzana se ve «5,8011E+12»",
+        { t: "Escribir en el texto si las cifras son porcentajes o personas", ok: true },
+        { t: "Volver a exportar: el título está mal" },
+        { t: "Nada: el título ya lo indica" } ] },
+    { t: "La región tiene 38 comunas y el CSV trae 36 filas. ¿Qué pasó?",
       opciones: [
-        { t: "Darle a la columna el formato «Número», con 0 decimales", ok: true },
-        { t: "Es un dato protegido: no contarlo como cero y decirlo en la nota" },
-        { t: "Escribir en el texto si son porcentajes o personas" },
-        { t: "Trae lo que estaba en pantalla: alejarse y descargarlo de nuevo, o decirlo en la nota" } ] },
-    { t: "En algunas celdas aparece «*» en vez de un número",
+        { t: "Faltan las comunas con datos protegidos" },
+        { t: "El archivo se descargó dañado" },
+        { t: "Trae lo que estaba en pantalla: hay que alejarse y descargarlo de nuevo, o decirlo en la nota", ok: true } ] },
+    { t: "Al abrir el CSV, todo quedó en la primera columna, separado por punto y coma. ¿Qué se hace?",
       opciones: [
-        { t: "Es un porcentaje: el signo está en el nombre de la columna" },
-        { t: "Presionar «Agregar temáticas», marcarlas y descargar" },
-        { t: "Es un dato protegido: no contarlo como cero y decirlo en la nota", ok: true },
-        { t: "Importarlo desde la pestaña «Datos», con el punto y coma como delimitador" } ] },
-    { t: "La columna «% Personas de 60 años o más» dice 17,8, sin el signo",
+        { t: "Borrar los punto y coma a mano" },
+        { t: "Importarlo desde la pestaña «Datos», con el punto y coma como delimitador", ok: true },
+        { t: "Descargarlo de nuevo hasta que se abra bien" } ] },
+    { t: "En algunas celdas del CSV aparece «*» en vez de un número. ¿Qué significa?",
       opciones: [
-        { t: "Escribir en el texto si son porcentajes o personas" },
-        { t: "Trae lo que estaba en pantalla: alejarse y descargarlo de nuevo, o decirlo en la nota" },
-        { t: "Darle a la columna el formato «Número», con 0 decimales" },
-        { t: "Es un porcentaje: el signo está en el nombre de la columna", ok: true } ] },
-    { t: "El mapa exportado en «% Relativo» y en «# Absoluto» tiene el mismo título",
-      opciones: [
-        { t: "Presionar «Agregar temáticas», marcarlas y descargar" },
-        { t: "Escribir en el texto si son porcentajes o personas", ok: true },
-        { t: "Importarlo desde la pestaña «Datos», con el punto y coma como delimitador" },
-        { t: "Es un dato protegido: no contarlo como cero y decirlo en la nota" } ] },
-    { t: "Se necesitan dos temáticas en el mismo archivo y la flecha del CSV solo muestra la temática activa",
-      opciones: [
-        { t: "Trae lo que estaba en pantalla: alejarse y descargarlo de nuevo, o decirlo en la nota" },
-        { t: "Darle a la columna el formato «Número», con 0 decimales" },
-        { t: "Presionar «Agregar temáticas», marcarlas y descargar", ok: true },
-        { t: "Es un porcentaje: el signo está en el nombre de la columna" } ] },
-    { t: "El CSV de las zonas de una comuna trae menos filas que zonas tiene la comuna, y en la leyenda hay un tramo rayado",
-      opciones: [
-        { t: "Lo oculto no se descarga: mostrar el tramo y descargarlo de nuevo, o decirlo en la nota", ok: true },
-        { t: "Trae lo que estaba en pantalla: alejarse y descargarlo de nuevo, o decirlo en la nota" },
-        { t: "Es un dato protegido: no contarlo como cero y decirlo en la nota" },
-        { t: "Presionar «Agregar temáticas», marcarlas y descargar" } ] }
+        { t: "Que hay cero casos" },
+        { t: "Que la fila está duplicada" },
+        { t: "Que es un dato protegido: no se cuenta como cero y se dice en la nota", ok: true } ] }
   ] }
   ]
 };

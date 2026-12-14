@@ -119,14 +119,15 @@ const CONTENIDO = {
     "</div>" +
     "<div class='advertencia'><p>Si una unidad pequeña no aparece, <strong>no es un error</strong>: fue agrupada, y sus datos están en la unidad con que se agrupó. Si el análisis necesita el detalle original, el visualizador no es la fuente: hay que pedirlo por los canales del INE, con el resguardo correspondiente.</p></div>" +
     "<p class='detalle'>En el mapa aparecen también localidades y entidades llamadas «Indeterminada», con datos: son entidades rurales agrupadas por este mismo resguardo. En las manzanas urbanas, en cambio, no existe una marca que identifique la agrupación, y es a propósito: la recodificación busca «minimizar los saltos en las secuencias numéricas que podrían evidenciar la ubicación de datos indeterminados» (<a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=8' target='_blank' rel='noopener' style='color:var(--c-azul)'>Nota técnica 5, p. 8</a>). Si se usa una unidad «Indeterminada», hay que declararlo.</p>" +
-    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Indeterminación geográfica:</strong> «la agrupación de datos espaciales, iniciando por las unidades territoriales de menor tamaño —como entidades de población rural, manzanas urbanas o aldeas— y avanzando progresivamente hacia niveles superiores […]». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=1' target='_blank' rel='noopener' style='color:var(--c-azul)'>Nota técnica 5, p. 1</a> · <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=8' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 8</a></p><p><strong>Vivienda particular ocupada:</strong> «aquellas viviendas particulares en las que viven personas de manera habitual y fueron contabilizadas durante el proceso de recolección oficial de datos». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/Glosario_CPV2024-1.pdf#page=2' target='_blank' rel='noopener' style='color:var(--c-azul)'>Glosario de conceptos generales, p. 2</a></p><p><strong>Población censada:</strong> «el total de personas contabilizadas y caracterizadas socio-demográficamente en el proceso de recolección censal». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/Glosario_CPV2024-1.pdf#page=2' target='_blank' rel='noopener' style='color:var(--c-azul)'>Glosario de conceptos generales, p. 2</a></p><p><strong>«Indeterminada»:</strong> cuando una entidad rural se agrupa por este resguardo, su categoría pasa a «Indeterminada» y su nombre a «INDETERMINADA»; si la agrupación junta entidades de localidades distintas, se crea una localidad indeterminada. <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Nota técnica 5, p. 6</a> y <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=8' target='_blank' rel='noopener' style='color:var(--c-azul)'>p. 8</a></p><p><strong>No confundir con la anonimización de los microdatos:</strong> es otro resguardo, para otra base: aplica «Recodificación global» y «Supresión parcial de variables», y «se suprime la información para categorías con menos de 50 casos a nivel de comuna». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=46' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 46</a> · <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Presentacion_microdatos_CPV2024.pdf#page=25' target='_blank' rel='noopener' style='color:var(--c-azul)'>Presentación de microdatos, p. 25</a></p></div></details>" },
+    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Indeterminación geográfica:</strong> «la agrupación de datos espaciales, comenzando por las unidades territoriales de menor tamaño (entidades de población rural, manzanas urbanas o manzanas de aldea) y avanzando hacia niveles superiores de la división geográfica censal, con el fin de resguardar la confidencialidad de los datos en aquellas unidades con riesgo de identificación». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=8' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 8</a></p><p><strong>Vivienda particular ocupada:</strong> «aquellas viviendas particulares en las que viven personas de manera habitual y fueron contabilizadas durante el proceso de recolección oficial de datos». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/Glosario_CPV2024-1.pdf#page=2' target='_blank' rel='noopener' style='color:var(--c-azul)'>Glosario de conceptos generales, p. 2</a></p><p><strong>Población censada:</strong> «el total de personas contabilizadas y caracterizadas socio-demográficamente en el proceso de recolección censal». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/Glosario_CPV2024-1.pdf#page=2' target='_blank' rel='noopener' style='color:var(--c-azul)'>Glosario de conceptos generales, p. 2</a></p><p><strong>No confundir con la anonimización de los microdatos:</strong> es otro resguardo, para otra base: aplica «Recodificación global» y «Supresión parcial de variables», y «se suprime la información para categorías con menos de 50 casos a nivel de comuna». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=46' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 46</a></p></div></details>" },
 
 { modulo: 1, tipo: "contenido", titulo: "Por qué una manzana aparece unida a otra",
   html: "<p>Lo mismo de la pantalla anterior, en movimiento, más dos cosas que ahí no están: con qué criterios se elige la unidad con que se agrupa y qué ley obliga a hacerlo. Si no puede reproducir el video, esto es lo que dice:</p>" +
     "<ul>" +
-    "<li>Las manzanas y entidades con una a tres viviendas ocupadas con morador presente no se publican por separado: se agrupan con una unidad cercana del mismo estrato.</li>" +
-    "<li>Se agrupan con la manzana o entidad más cercana, la de menos viviendas ocupadas y, en primer lugar, dentro de la misma zona censal o localidad.</li>" +
+    "<li>Las manzanas y entidades con una a tres viviendas ocupadas con morador presente no se publican por separado: se agrupan con una unidad cercana.</li>" +
+    "<li>Se agrupan con la manzana o entidad más cercana, la de menos viviendas ocupadas y, en primer lugar, dentro del mismo nivel geográfico.</li>" +
     "<li>El resultado es un polígono multiparte: varias manzanas, un solo código y una sola fila.</li>" +
+    "<li>Lo exige la ley: la Ley N° 17.374, del Secreto Estadístico, y la Ley N° 19.628, sobre protección de la vida privada, obligan al INE a que ninguna información publicada permita identificar a personas ni a hogares.</li>" +
     "<li>Antes de afirmar algo sobre «esa manzana», conviene revisar si es una unidad agrupada.</li>" +
     "</ul>" +
     "<div class='tarjeta'><h3>Lo que queda de este módulo</h3><ul>" +
@@ -134,7 +135,7 @@ const CONTENIDO = {
     "<li>Lo medido o seleccionado es una referencia: hay que declarar de dónde salió.</li>" +
     "<li>Una unidad pequeña que no aparece fue agrupada con otra: no es un error.</li>" +
     "</ul></div>" +
-    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Estrato censal:</strong> «Clasificación geográfica […] que distingue entre áreas urbanas, subdivididas en manzanas, y dos tipos de área rural: el área rural concentrada o “aldea”, también subdividida en manzanas, y el área rural dispersa, subdividida en entidades». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=1' target='_blank' rel='noopener' style='color:var(--c-azul)'>Nota técnica 5, p. 1</a></p><p><strong>Zona censal y localidad:</strong> en el área urbana, «Entidad urbana → Zona Censal → Manzana»; en la rural, «Localidad → Entidad rural → Manzana aldea (solo en categoría Aldea)». Las traza el INE «con objetivos operativos, por lo que no revisten un carácter legal». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 6</a></p><p><strong>Polígono multiparte:</strong> «Esta técnica, propia de los Sistemas de Información Geográfica (SIG), permite agrupar múltiples elementos (manzanas y entidades) en un único registro tabular». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=9' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 9</a></p></div></details>" +
+    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Polígono multiparte:</strong> «Esta técnica, propia de los Sistemas de Información Geográfica (SIG), permite agrupar múltiples elementos (manzanas y entidades) en un único registro tabular». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=9' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 9</a></p></div></details>" +
     "<div class='video-wrap'><video controls preload='none' playsinline poster='assets/video/V-indeterminacion-video.jpg'><source src='assets/video/V-indeterminacion-video.mp4' type='video/mp4'><track kind='subtitles' srclang='es' label='Español' default src='assets/video/V-indeterminacion-video.vtt'></video><div class='video-titulo'>Por qué una manzana aparece unida a otra · 2:24</div></div>",
   video: "assets/video/V-indeterminacion-video.mp4",
   duracion: "2:24" },
@@ -160,62 +161,37 @@ const CONTENIDO = {
     { t: "Conocer los datos propios de una manzana con dos viviendas ocupadas, publicada unida a otra", cat: "fuente" },
     { t: "Obtener por separado los datos de cada entidad rural agrupada en una «Indeterminada»", cat: "fuente" }
   ],
-  cierre: "La selección y la medición orientan: sirven para estimar y comparar, diciendo de dónde salió la cifra («aproximado, medido sobre el visualizador»). Un deslinde o un acto administrativo necesitan una medida con validez ante terceros, que el visualizador no entrega. Y una unidad con una a tres viviendas ocupadas con morador presente no se publica por separado: se agrupa con la más cercana del mismo estrato, la de menos viviendas ocupadas, en primer lugar dentro de su zona censal o localidad, y sus datos van en la unidad resultante. Ese detalle original no está en el visualizador: se pide por los canales del INE, con el resguardo correspondiente." },
+  cierre: "La selección y la medición orientan: sirven para estimar y comparar, diciendo de dónde salió la cifra («aproximado, medido sobre el visualizador»). Un deslinde o un acto administrativo necesitan una medida con validez ante terceros, que el visualizador no entrega. Y una unidad con una a tres viviendas ocupadas con morador presente no se publica por separado: se agrupa con la más cercana, la de menos viviendas ocupadas, en primer lugar dentro del mismo nivel geográfico, y sus datos van en la unidad resultante. Ese detalle original no está en el visualizador: se pide por los canales del INE, con el resguardo correspondiente." },
 
-{ modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: tres comunas seleccionadas",
-  html: "<p>Antes de responder, realice esta tarea en el visualizador: temática Edad, indicador «Personas de 60 años o más», región Valparaíso y nivel «Comunas». Con «Selección múltiple», «Punteo individual», seleccione <strong>Quilpué, Villa Alemana y Viña del Mar</strong>, y descargue el CSV desde la tabla.</p>" +
-    "<p>Las tres primeras preguntas son sobre esa tarea; las demás, sobre todo el módulo. Elija una alternativa en cada una. Este ejercicio es la evaluación del módulo.</p>",
+{ modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: seleccionar, medir y agrupar",
+  html: "<p>Cinco preguntas sobre lo que vio en el módulo. Elija una alternativa en cada una.</p>" +
+    "<p>Este ejercicio es la evaluación del módulo: se aprueba con tres respuestas correctas.</p>",
   preguntas: [
-    { t: "Con las tres comunas seleccionadas y el mapa en «% Relativo», ¿qué muestra el panel?",
+    { t: "¿Con qué herramienta se mide una distancia o un área en el mapa?",
       opciones: [
-        { t: "69,6 %, la suma de los tres porcentajes" },
-        { t: "149.536 personas de 60 años o más, con «Σ Agregado de 3 elementos»", ok: true },
-        { t: "El porcentaje de personas de 60 años o más sobre la población de las tres juntas" } ] },
-    { t: "Con la misma selección, cambie el indicador a «Promedio de edad». ¿Qué muestra el panel?",
+        { t: "«Medición de distancia y área»", ok: true },
+        { t: "«Selección múltiple»" },
+        { t: "«Crear ficha territorial»" } ] },
+    { t: "Con tres comunas seleccionadas, el panel suma sus «Personas de 60 años o más». Si se cambia el indicador a «Promedio de edad», ¿qué muestra el panel?",
       opciones: [
         { t: "La suma de los tres promedios" },
-        { t: "El promedio de los tres promedios" },
-        { t: "Un aviso: ese indicador no se agrega entre territorios", ok: true } ] },
-    { t: "¿Qué trae el CSV de la selección y cómo se llama?",
-      opciones: [
-        { t: "Solo las tres comunas, en un archivo que se llama igual que el de toda la región", ok: true },
-        { t: "Las 38 comunas de la región, con las tres seleccionadas al comienzo" },
-        { t: "Solo las tres comunas, en un archivo cuyo nombre dice que es una selección" } ] },
-    { t: "Al seleccionar varias manzanas, una no tiene el dato del indicador. ¿Qué hace el panel?",
-      opciones: [
-        { t: "Suma las que tienen el dato y dice cuántas quedaron sin dato", ok: true },
-        { t: "Cuenta como cero la que no tiene el dato, sin avisar" },
-        { t: "No muestra la suma hasta que se quite esa manzana de la selección" } ] },
-    { t: "Con una comuna marcada en la lista de comunas, se quiere seleccionar una manzana de la comuna vecina. ¿Qué ocurre?",
-      opciones: [
-        { t: "Se selecciona sin problema: la selección cruza el límite comunal" },
-        { t: "No se puede: solo se dibujan las manzanas de la comuna marcada, y hay que dejar marcada solo la región", ok: true },
-        { t: "Se selecciona, pero el panel no la suma con las de la otra comuna" } ] },
-    { t: "Un buffer de 8.000 metros desde un punto de la ciudad de Quilpué, con el nivel en «Comunas», selecciona territorios. ¿Qué suma el panel?",
-      opciones: [
-        { t: "Las personas que viven dentro del círculo" },
-        { t: "Las personas que viven dentro del círculo, separadas por comuna" },
-        { t: "Las personas de las comunas completas que toca el círculo", ok: true } ] },
+        { t: "Un aviso: ese indicador no se agrega entre territorios", ok: true },
+        { t: "El promedio más alto de los tres" } ] },
     { t: "¿Para cuál de estos usos sirve una superficie medida en el visualizador?",
       opciones: [
         { t: "Acreditar la superficie de un terreno ante una notaría" },
-        { t: "Mostrar un orden de magnitud en un informe, diciendo de dónde salió", ok: true },
-        { t: "Fundamentar un reclamo que deba resistir una impugnación" } ] },
-    { t: "Una manzana con una a tres viviendas ocupadas con morador presente no se publica por separado. ¿Qué pasa con sus datos?",
-      opciones: [
-        { t: "Pasan a la unidad cercana con que se agrupó: es la indeterminación geográfica", ok: true },
-        { t: "Se eliminan del mapa y de los totales, por confidencialidad" },
-        { t: "Se publican en esa manzana con «*», como un dato protegido" } ] },
+        { t: "Fundamentar un reclamo que deba resistir una impugnación" },
+        { t: "Mostrar un orden de magnitud en un informe, diciendo de dónde salió", ok: true } ] },
     { t: "El panel de una manzana de Quilpué dice «Sin datos censales». ¿Qué significa?",
       opciones: [
         { t: "Que se agrupó con otra manzana por la indeterminación geográfica" },
-        { t: "Que su dato está protegido y se publica en la zona o la comuna" },
-        { t: "Que en esa manzana no se censó a nadie, aunque sí aparece en el mapa", ok: true } ] },
-    { t: "¿Con qué unidad se agrupa una manzana o entidad con una a tres viviendas ocupadas con morador presente?",
+        { t: "Que el mapa no terminó de cargar" },
+        { t: "Que en esa manzana no se censó a nadie, aunque aparece en el mapa", ok: true } ] },
+    { t: "¿Por qué una manzana con una a tres viviendas ocupadas con morador presente se agrupa con otra unidad?",
       opciones: [
-        { t: "Con la de más viviendas ocupadas de su comuna, para que el dato no se note" },
-        { t: "Con la más cercana y de menos viviendas ocupadas, del mismo estrato y, primero, de su zona o localidad", ok: true },
-        { t: "Con cualquier unidad vecina, aunque sea de otra comuna o de otro estrato" } ] }
+        { t: "Para que no se pueda identificar a quienes viven ahí: lo exige la ley del secreto estadístico", ok: true },
+        { t: "Para que el mapa cargue más rápido" },
+        { t: "Porque sus datos tienen errores" } ] }
   ] }
   ]
 };

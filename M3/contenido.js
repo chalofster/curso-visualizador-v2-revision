@@ -159,60 +159,35 @@ const CONTENIDO = {
   ],
   cierre: "Quilpué supera el corte superior por 0,3 puntos (24,1 % frente a 23,8 %): su casilla es frágil y hay que decirlo, no afirmarla con «claramente». La primera de Maipú se sostiene: declara el universo y describe lo que el mapa muestra. La segunda habla de personas, y el mapa habla de comunas: no dice cuántas de las personas ocupadas llegaron de otro país. «Provoca» tiene dirección, y la puso quien escribe; una explicación posible, que no sale del mapa, es que donde no llega el alcantarillado tampoco llega la recolección de basura. La de El Quisco es cierta entre las comunas del país, sin filtro, pero no lo dice: con otro universo, su casilla puede cambiar. Y las esquinas «Alto / Bajo» y «Bajo / Alto» son justamente las que no siguen el patrón." },
 
-{ modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: ¿esta afirmación se sostiene?",
-  html: "<p>Diez afirmaciones hechas con un mapa comparado. Clasifique cada una: <strong>se sostiene</strong>, <strong>no se sostiene</strong> o <strong>depende del filtro o del nivel</strong>. La tercera es la que hay que aprender a ver: afirmaciones sin error de lógica a las que les falta decir contra qué universo se hicieron. Este ejercicio es la evaluación del módulo.</p>" +
-    "<p><strong>Clasifique cada afirmación según lo que se puede defender:</strong></p>",
+{ modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: leer el mapa comparado",
+  html: "<p>Cinco preguntas sobre lo que vio en el módulo. Elija una alternativa en cada una.</p>" +
+    "<p>Este ejercicio es la evaluación del módulo: se aprueba con tres respuestas correctas.</p>",
   preguntas: [
-    { t: "Entre todas las comunas del país, Alto del Carmen está en la casilla alta de los dos indicadores",
+    { t: "En el mapa comparado, ¿cómo ordena el visualizador las comunas en cada indicador?",
       opciones: [
-        { t: "Se sostiene", ok: true },
-        { t: "No se sostiene" },
-        { t: "Depende del filtro o del nivel" } ] },
-    { t: "Freirina está en la casilla alta de los dos indicadores",
+        { t: "Las divide en tres grupos de tamaño similar: bajo, medio y alto", ok: true },
+        { t: "Las divide en dos: sobre y bajo el promedio nacional" },
+        { t: "Las ordena por región, de norte a sur" } ] },
+    { t: "En las comunas con más personas mayores también hay más analfabetismo. ¿Se puede afirmar que el envejecimiento causa el analfabetismo?",
       opciones: [
-        { t: "Se sostiene" },
-        { t: "No se sostiene" },
-        { t: "Depende del filtro o del nivel", ok: true } ] },
-    { t: "En estas comunas, el envejecimiento eleva el analfabetismo",
+        { t: "Sí: el mapa lo muestra" },
+        { t: "No: el mapa muestra que los dos indicadores coinciden, no por qué", ok: true },
+        { t: "Sí, si se mira el mapa por manzanas" } ] },
+    { t: "Freirina está en «Medio · Medio» entre las comunas del país y en «Alto · Alto» con el filtro de Atacama. ¿Por qué cambia?",
       opciones: [
-        { t: "Se sostiene" },
-        { t: "No se sostiene", ok: true },
-        { t: "Depende del filtro o del nivel" } ] },
-    { t: "La inmigración internacional genera ocupación en estas comunas",
+        { t: "Porque sus datos se actualizaron al filtrar" },
+        { t: "Porque cambió la paleta del mapa" },
+        { t: "Porque los cortes se calculan con otro conjunto de comunas", ok: true } ] },
+    { t: "Un mapa comparado muestra que dos indicadores sobre un grupo de población coinciden en algunas comunas. Antes de escribir una conclusión, ¿qué corresponde?",
       opciones: [
-        { t: "Se sostiene" },
-        { t: "No se sostiene", ok: true },
-        { t: "Depende del filtro o del nivel" } ] },
-    { t: "Entre las 345 comunas del país, hay algunas con muchas personas mayores y poco analfabetismo: no todas siguen el patrón",
+        { t: "Nada: si el mapa lo muestra, se puede afirmar" },
+        { t: "Recordar que el mapa habla de territorios, no de las personas, y no leerlo como causa", ok: true },
+        { t: "Cambiar a la paleta de daltonismo para confirmarlo" } ] },
+    { t: "Alguien escribe: «Mi comuna está en la casilla Bajo / Bajo». ¿Qué le falta para que se sostenga?",
       opciones: [
-        { t: "Se sostiene", ok: true },
-        { t: "No se sostiene" },
-        { t: "Depende del filtro o del nivel" } ] },
-    { t: "Tierra Amarilla está en el grupo Medio de analfabetismo",
-      opciones: [
-        { t: "Se sostiene" },
-        { t: "No se sostiene" },
-        { t: "Depende del filtro o del nivel", ok: true } ] },
-    { t: "Los dos indicadores coinciden; una explicación posible, que no sale del mapa, es que las generaciones mayores tuvieron menos acceso a la escuela",
-      opciones: [
-        { t: "Se sostiene", ok: true },
-        { t: "No se sostiene" },
-        { t: "Depende del filtro o del nivel" } ] },
-    { t: "En estas comunas, el envejecimiento lleva a tener menos internet en el hogar",
-      opciones: [
-        { t: "Se sostiene" },
-        { t: "No se sostiene", ok: true },
-        { t: "Depende del filtro o del nivel" } ] },
-    { t: "Mi comuna está en la casilla «Bajo / Bajo» del mapa comparado",
-      opciones: [
-        { t: "Se sostiene" },
-        { t: "No se sostiene" },
-        { t: "Depende del filtro o del nivel", ok: true } ] },
-    { t: "Entre las 345 comunas del país, 84 están en la casilla alta de pozo negro y de basura enterrada o quemada",
-      opciones: [
-        { t: "Se sostiene", ok: true },
-        { t: "No se sostiene" },
-        { t: "Depende del filtro o del nivel" } ] }
+        { t: "Decir contra qué comunas se calcularon los cortes: las del país o las de un filtro", ok: true },
+        { t: "Decir el color de la casilla" },
+        { t: "Nada: la afirmación ya está completa" } ] }
   ] }
   ]
 };

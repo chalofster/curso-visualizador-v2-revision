@@ -125,7 +125,7 @@ const CONTENIDO = {
     "<tr><td>País</td><td>19,8 % (3.665.028)</td></tr>" +
     "</tbody></table></div>" +
     "<p>Y en el nivel «Regiones», sin nada seleccionado, el panel muestra el <strong>valor nacional</strong> de todos los indicadores de la temática. Es la primera referencia para saber si un valor es alto o bajo.</p>" +
-    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Entidad urbana:</strong> «un asentamiento humano con continuidad y concentración de construcciones en un amanzanamiento regular con población mayor a 2.000 habitantes, o entre 1.001 y 2.000 habitantes donde menos del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Aldea:</strong> «el área rural concentrada o “aldea”, también subdividida en manzanas». Tiene entre 301 y 2.000 habitantes, con «amanzanamiento, concentración, continuidad de construcciones». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=1' target='_blank' rel='noopener' style='color:var(--c-azul)'>Nota técnica 5, p. 1</a> · <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 6</a></p><p><strong>Entidad rural:</strong> «un asentamiento humano con población menor o igual a 1.000 habitantes, o entre 1.001 y 2.000 habitantes donde más del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Zona censal y localidad:</strong> en el área urbana, «Entidad urbana → Zona Censal → Manzana»; en la rural, «Localidad → Entidad rural → Manzana aldea (solo en categoría Aldea)». Las traza el INE «con objetivos operativos, por lo que no revisten un carácter legal». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 6</a></p><p><strong>Manzana:</strong> «la unidad geográfica básica con fines estadísticos que conforman zonas censales en áreas urbanas y aldeas en el ámbito rural, contiene un grupo de viviendas contiguas o separadas, edificios, establecimientos y/o predios, delimitados por rasgos geográficos, culturales y naturales». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p></div></details>" },
+    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Entidad urbana:</strong> «un asentamiento humano con continuidad y concentración de construcciones en un amanzanamiento regular con población mayor a 2.000 habitantes, o entre 1.001 y 2.000 habitantes donde menos del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Aldea:</strong> categoría de entidad poblada con «amanzanamiento, concentración, continuidad de construcciones» y una población de entre 301 y 2.000 habitantes. <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 6</a></p><p><strong>Entidad rural:</strong> «un asentamiento humano con población menor o igual a 1.000 habitantes, o entre 1.001 y 2.000 habitantes donde más del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Manzana:</strong> «la unidad geográfica básica con fines estadísticos que conforman zonas censales en áreas urbanas y aldeas en el ámbito rural, contiene un grupo de viviendas contiguas o separadas, edificios, establecimientos y/o predios, delimitados por rasgos geográficos, culturales y naturales». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p></div></details>" },
 
 { modulo: 1, tipo: "contenido", titulo: "Mostrar solo una parte del mapa",
   html: "<p>El visualizador permite dejar a la vista solo una parte del mapa de dos maneras: filtrando un distrito o una zona, u ocultando un tramo de la leyenda.</p>" +
@@ -238,60 +238,35 @@ const CONTENIDO = {
   ],
   cierre: "Se observa un patrón: si la pregunta cuenta <strong>personas</strong>, la dimensión es Población; si cuenta <strong>hogares</strong>, Hogares; si cuenta <strong>viviendas</strong>, Viviendas. Una pregunta mal encuadrada lleva a la temática equivocada, y a un porcentaje calculado sobre otro total." },
 
-{ modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: ¿qué cambió en el mapa?",
-  html: "<p>Diez situaciones. En las ocho primeras, alguien tocó algo y el mapa se ve distinto, aunque el dato es el mismo. Mire la <strong>leyenda</strong> y decida qué cambió: si se recalcularon sus cortes, si cambiaron solo sus colores o si no cambió ninguno de los dos. Las dos últimas son sobre porcentaje y cantidad. Este ejercicio es la evaluación del módulo.</p>" +
-    "<p><strong>Elija una alternativa en cada situación:</strong></p>",
+{ modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: leer el mapa",
+  html: "<p>Cinco preguntas sobre lo que vio en el módulo. Elija una alternativa en cada una.</p>" +
+    "<p>Este ejercicio es la evaluación del módulo: se aprueba con tres respuestas correctas.</p>",
   preguntas: [
-    { t: "Cambié la paleta a «Viridis (daltonismo)» para proyectar el mapa",
+    { t: "¿En qué orden se arma un mapa en el visualizador?",
       opciones: [
-        { t: "Se recalcularon los cortes de la leyenda" },
-        { t: "Cambiaron los colores, pero no los cortes", ok: true },
-        { t: "No cambiaron ni los cortes ni los colores de la leyenda" } ] },
-    { t: "Moví el control «Transparencia» hasta ver las calles del fondo",
+        { t: "Territorio, nivel, temática e indicador" },
+        { t: "Temática, indicador, territorio y nivel", ok: true },
+        { t: "Indicador, nivel, temática y territorio" } ] },
+    { t: "Se cambió la paleta a «Viridis (daltonismo)» para proyectar el mapa. ¿Qué cambió?",
       opciones: [
-        { t: "Se recalcularon los cortes de la leyenda" },
-        { t: "Cambiaron los colores, pero no los cortes" },
-        { t: "No cambiaron ni los cortes ni los colores de la leyenda", ok: true } ] },
-    { t: "Pasé el control «Ver:» de «% Relativo» a «# Absoluto»",
+        { t: "El dato de cada comuna" },
+        { t: "Los cortes de la leyenda" },
+        { t: "Solo los colores: el dato y los cortes son los mismos", ok: true } ] },
+    { t: "Al acercarse, el nivel pasó solo de «Regiones» a «Comunas». ¿Qué pasa con la leyenda?",
       opciones: [
-        { t: "Se recalcularon los cortes de la leyenda", ok: true },
-        { t: "Cambiaron los colores, pero no los cortes" },
-        { t: "No cambiaron ni los cortes ni los colores de la leyenda" } ] },
-    { t: "Me acerqué y el nivel pasó solo de «Regiones» a «Comunas»",
+        { t: "Sus cortes se recalculan con las comunas", ok: true },
+        { t: "Queda igual, porque el dato no cambió" },
+        { t: "Desaparece hasta volver a elegir el indicador" } ] },
+    { t: "Se necesita saber en qué comunas viven más personas de 60 años o más, para dimensionar cuántas habría que atender. ¿Qué posición del control «Ver:» corresponde?",
       opciones: [
-        { t: "Se recalcularon los cortes de la leyenda", ok: true },
-        { t: "Cambiaron los colores, pero no los cortes" },
-        { t: "No cambiaron ni los cortes ni los colores de la leyenda" } ] },
-    { t: "Con una zona seleccionada, presioné «Filtrar distrito» y el mapa quedó solo con ese distrito",
+        { t: "«% Relativo»" },
+        { t: "«# Absoluto»", ok: true },
+        { t: "Cualquiera de las dos: ordenan igual a las comunas" } ] },
+    { t: "Con una zona seleccionada, se presionó «Filtrar distrito» y el mapa quedó solo con ese distrito. ¿Qué pasa con los cortes de la leyenda?",
       opciones: [
-        { t: "Se recalcularon los cortes de la leyenda" },
-        { t: "Cambiaron los colores, pero no los cortes" },
-        { t: "No cambiaron ni los cortes ni los colores de la leyenda", ok: true } ] },
-    { t: "Marqué una región en la lista de regiones y el mapa quedó filtrado en ella",
-      opciones: [
-        { t: "Se recalcularon los cortes de la leyenda", ok: true },
-        { t: "Cambiaron los colores, pero no los cortes" },
-        { t: "No cambiaron ni los cortes ni los colores de la leyenda" } ] },
-    { t: "Cambié el mapa base de «Claro» a «Satélite Esri»",
-      opciones: [
-        { t: "Se recalcularon los cortes de la leyenda" },
-        { t: "Cambiaron los colores, pero no los cortes" },
-        { t: "No cambiaron ni los cortes ni los colores de la leyenda", ok: true } ] },
-    { t: "Elegí «Zonas - Localidades» en el control del nivel",
-      opciones: [
-        { t: "Se recalcularon los cortes de la leyenda", ok: true },
-        { t: "Cambiaron los colores, pero no los cortes" },
-        { t: "No cambiaron ni los cortes ni los colores de la leyenda" } ] },
-    { t: "Se necesita saber en qué comunas viven más personas de 60 años o más, para dimensionar cuántas habría que atender. ¿Qué posición del control «Ver:» responde esa pregunta?",
-      opciones: [
-        { t: "«% Relativo», que dice qué comunas tienen la población más envejecida" },
-        { t: "«# Absoluto», que dice cuántas personas son en cada comuna", ok: true },
-        { t: "Cualquiera de las dos posiciones: ordenan igual a las comunas" } ] },
-    { t: "En el mapa por manzanas, una manzana con pocas personas aparece en el tramo más alto del porcentaje. Antes de sacar una conclusión, ¿qué se recomienda?",
-      opciones: [
-        { t: "Cambiar la paleta, para ver si la manzana sigue destacando" },
-        { t: "Revisar también «# Absoluto»: con un total pequeño, una sola persona mueve mucho el porcentaje", ok: true },
-        { t: "Nada más: el porcentaje ya corrige por el tamaño de la manzana" } ] }
+        { t: "Siguen siendo los mismos: el filtro de distrito no los recalcula", ok: true },
+        { t: "Se recalculan solo con las zonas del distrito" },
+        { t: "Desaparecen hasta quitar el filtro" } ] }
   ] }
   ]
 };

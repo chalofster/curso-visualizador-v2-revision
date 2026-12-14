@@ -90,7 +90,7 @@ const CONTENIDO = {
     "</tbody></table></div>" +
     "<p>Y la pregunta final: las <strong>«Personas»</strong> de dos comunas sí se suman, porque son conteos de territorios que no se tocan. El <strong>«Promedio de edad»</strong>, no: el promedio de las dos juntas depende de cuántas personas tiene cada una. Al comparar, la ficha pasa a una tabla: una columna por territorio y, al lado, el país y la región cuando es la misma para todos (si son de regiones distintas, la región de cada uno aparece bajo su valor). No agrega una fila de totales: la suma, si corresponde, hay que hacerla aparte.</p>" +
     "<div class='destacado'><p>Con la densidad ocurre lo mismo, y es aún más evidente: Quilpué tiene 303,3 habitantes por kilómetro cuadrado y Viña del Mar 2.778,9. Sumarlas da un número que no describe a ninguna de las dos ni a ambas juntas.</p></div>" +
-    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Entidad urbana:</strong> «un asentamiento humano con continuidad y concentración de construcciones en un amanzanamiento regular con población mayor a 2.000 habitantes, o entre 1.001 y 2.000 habitantes donde menos del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Aldea:</strong> «el área rural concentrada o “aldea”, también subdividida en manzanas». Tiene entre 301 y 2.000 habitantes, con «amanzanamiento, concentración, continuidad de construcciones». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/N5_Nota%20Tecnica_indeterminacion_geografica_CPV2024.pdf#page=1' target='_blank' rel='noopener' style='color:var(--c-azul)'>Nota técnica 5, p. 1</a> · <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 6</a></p><p><strong>Entidad rural:</strong> «un asentamiento humano con población menor o igual a 1.000 habitantes, o entre 1.001 y 2.000 habitantes donde más del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Zona censal y localidad:</strong> en el área urbana, «Entidad urbana → Zona Censal → Manzana»; en la rural, «Localidad → Entidad rural → Manzana aldea (solo en categoría Aldea)». Las traza el INE «con objetivos operativos, por lo que no revisten un carácter legal». <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 6</a></p><p><strong>Manzana:</strong> «la unidad geográfica básica con fines estadísticos que conforman zonas censales en áreas urbanas y aldeas en el ámbito rural, contiene un grupo de viviendas contiguas o separadas, edificios, establecimientos y/o predios, delimitados por rasgos geográficos, culturales y naturales». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p></div></details>" },
+    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Entidad urbana:</strong> «un asentamiento humano con continuidad y concentración de construcciones en un amanzanamiento regular con población mayor a 2.000 habitantes, o entre 1.001 y 2.000 habitantes donde menos del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Aldea:</strong> categoría de entidad poblada con «amanzanamiento, concentración, continuidad de construcciones» y una población de entre 301 y 2.000 habitantes. <a href='https://storage.googleapis.com/bktdescargascenso2024/Datos_agregados/Manual_uso_cartografia_CPV2024.pdf#page=6' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de cartografía, p. 6</a></p><p><strong>Entidad rural:</strong> «un asentamiento humano con población menor o igual a 1.000 habitantes, o entre 1.001 y 2.000 habitantes donde más del 50% de la población que declara haber trabajado se dedica a actividades primarias». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p><p><strong>Manzana:</strong> «la unidad geográfica básica con fines estadísticos que conforman zonas censales en áreas urbanas y aldeas en el ámbito rural, contiene un grupo de viviendas contiguas o separadas, edificios, establecimientos y/o predios, delimitados por rasgos geográficos, culturales y naturales». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=20' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 20</a></p></div></details>" },
 
 { modulo: 1, tipo: "contenido", titulo: "Lo que se suma y lo que no",
   html: "<p>Antes de sumar cifras de dos fichas, tres preguntas. Si las respuestas son «se cuenta», «el conteo» y «sí», la suma vale:</p>" +
@@ -110,7 +110,7 @@ const CONTENIDO = {
     "<tr><td><strong>Total</strong></td><td><strong>12</strong></td><td><strong>4</strong></td></tr>" +
     "</tbody></table></div>" +
     "<div class='advertencia'><p><strong>La ficha no advierte este error.</strong> No dice qué cifras se suman, y una planilla suma promedios y porcentajes igual que conteos: el resultado se ve como cualquier otro número. En las tarjetas de Hogares y de Vivienda, además, la cifra grande es el porcentaje: para sumar, use el número que va debajo.</p></div>" +
-    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Hogar:</strong> «una o más personas, que residen en una misma vivienda o parte de ella y se benefician de un mismo presupuesto para alimentación. Las personas que conforman un hogar pueden tener vínculos familiares o no». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/Glosario_CPV2024-1.pdf#page=1' target='_blank' rel='noopener' style='color:var(--c-azul)'>Glosario de conceptos generales, p. 1</a></p><p><strong>Vivienda particular ocupada:</strong> «aquellas viviendas particulares en las que viven personas de manera habitual y fueron contabilizadas durante el proceso de recolección oficial de datos. Al momento de la visita puede que estas personas se hayan encontrado o no presentes». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/Glosario_CPV2024-1.pdf#page=2' target='_blank' rel='noopener' style='color:var(--c-azul)'>Glosario de conceptos generales, p. 2</a></p><p><strong>Hogares con jefatura de hogar femenina:</strong> «Porcentaje de hogares en que su jefatura de hogar es de sexo mujer». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/12/manual_uso_microdatos_censo2024.pdf#page=81' target='_blank' rel='noopener' style='color:var(--c-azul)'>Manual de uso de microdatos, p. 81</a></p></div></details>" },
+    "<details class='ayuda'><summary>Conceptos de esta pantalla: definiciones oficiales</summary><div class='ayuda-cuerpo'><p>Definiciones oficiales del INE. Cada enlace abre el documento (PDF) en otra pestaña, en la página citada.</p><p><strong>Hogar:</strong> «una o más personas, que residen en una misma vivienda o parte de ella y se benefician de un mismo presupuesto para alimentación. Las personas que conforman un hogar pueden tener vínculos familiares o no». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/Glosario_CPV2024-1.pdf#page=1' target='_blank' rel='noopener' style='color:var(--c-azul)'>Glosario de conceptos generales, p. 1</a></p><p><strong>Vivienda particular ocupada:</strong> «aquellas viviendas particulares en las que viven personas de manera habitual y fueron contabilizadas durante el proceso de recolección oficial de datos». <a href='https://censo2024.ine.gob.cl/wp-content/uploads/2025/03/Glosario_CPV2024-1.pdf#page=2' target='_blank' rel='noopener' style='color:var(--c-azul)'>Glosario de conceptos generales, p. 2</a></p></div></details>" },
 
 { modulo: 1, tipo: "contenido", titulo: "Cada porcentaje tiene su total",
   html: "<p>Un porcentaje dice cuántos de un total, y en la ficha cada indicador tiene el suyo: el de las <strong>personas</strong>, el de los <strong>hogares</strong> o el de las <strong>viviendas</strong>. Las tarjetas de Hogares y de Vivienda lo anotan bajo el nombre («% de hogares», «% de viviendas»), y 12 de los 16 indicadores predefinidos traen un botón «i» con su definición; en las demás conviene revisar sobre qué total se calculan. Tres cifras de Quilpué, cada una sobre su total:</p>" +
@@ -174,59 +174,35 @@ const CONTENIDO = {
       retro: "Cada indicador de «Asistencia» tiene como total su propio tramo de edad. Antes de comparar dos porcentajes, se revisa de qué total son; si no es el mismo, se compara cada uno con su región o su país.<br><br><strong>En las seis:</strong> un porcentaje se compara solo con otro del mismo total; el conteo se suma y su porcentaje no; y «0», «*» y «-» son tres cosas distintas. El ejercicio evaluado aplica estas reglas a sumas concretas." }
   ] },
 
-{ modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: ¿se puede sumar?",
-  html: "<p>Diez preguntas. En las nueve primeras, alguien quiere sumar cifras de fichas territoriales: clasifique cada suma como <strong>se puede sumar</strong>, <strong>no se suma</strong> o <strong>el total queda incompleto</strong>. La tercera categoría es la que requiere más atención: la suma se puede hacer, pero falta un dato que no es cero. La última pregunta es sobre el total de cada porcentaje. Este ejercicio es la evaluación del módulo.</p>",
+{ modulo: 1, tipo: "examen", titulo: "Ejercicio evaluado: leer la ficha",
+  html: "<p>Cinco preguntas sobre lo que vio en el módulo. Elija una alternativa en cada una.</p>" +
+    "<p>Este ejercicio es la evaluación del módulo: se aprueba con tres respuestas correctas.</p>",
   preguntas: [
-    { t: "Las «Personas» de dos comunas vecinas, para tener la población de ambas",
+    { t: "¿Cómo se abre la ficha territorial de una comuna?",
       opciones: [
-        { t: "Se puede sumar", ok: true },
-        { t: "No se suma" },
-        { t: "El total queda incompleto" } ] },
-    { t: "El «Promedio de edad» de dos comunas",
+        { t: "Con «Crear ficha territorial», al final del panel derecho: se abre en otra pestaña", ok: true },
+        { t: "Con doble clic sobre la leyenda del mapa" },
+        { t: "Desde el menú «Descargar CSV»" } ] },
+    { t: "Se quiere conocer la población de dos comunas vecinas sumando las «Personas» de sus fichas. ¿Se puede?",
       opciones: [
-        { t: "Se puede sumar" },
-        { t: "No se suma", ok: true },
-        { t: "El total queda incompleto" } ] },
-    { t: "Los «Inmigrantes internacionales» de cinco manzanas, dos de ellas con «*»",
+        { t: "No: nunca se suman cifras de fichas distintas" },
+        { t: "Solo si se calcula el promedio de las dos" },
+        { t: "Sí: son conteos de dos territorios del mismo nivel", ok: true } ] },
+    { t: "En la ficha de Quilpué, el 24,1 % de las personas tiene 60 años o más y el 20,5 % de los hogares es unipersonal. ¿Se pueden comparar esas dos cifras?",
       opciones: [
-        { t: "Se puede sumar" },
-        { t: "No se suma" },
-        { t: "El total queda incompleto", ok: true } ] },
-    { t: "La «Densidad poblacional» de Quilpué y la de Viña del Mar",
+        { t: "Sí: las dos son porcentajes" },
+        { t: "No: uno es un porcentaje de las personas y el otro, de los hogares", ok: true },
+        { t: "Sí: las dos son de la misma comuna" } ] },
+    { t: "En la ficha de una manzana, una cifra aparece como «*». ¿Qué significa?",
       opciones: [
-        { t: "Se puede sumar" },
-        { t: "No se suma", ok: true },
-        { t: "El total queda incompleto" } ] },
-    { t: "Los «Hogares con jefatura de hogar femenina» de tres comunas",
+        { t: "Que hubo un error al cargar la ficha" },
+        { t: "Que en esa manzana hay cero casos" },
+        { t: "Que es un dato protegido por secreto estadístico: no es un cero", ok: true } ] },
+    { t: "En la ficha de una comuna, ¿con qué se compara cada cifra?",
       opciones: [
-        { t: "Se puede sumar", ok: true },
-        { t: "No se suma" },
-        { t: "El total queda incompleto" } ] },
-    { t: "Las «Personas» de Quilpué y las de la Región de Valparaíso",
-      opciones: [
-        { t: "Se puede sumar" },
-        { t: "No se suma", ok: true },
-        { t: "El total queda incompleto" } ] },
-    { t: "Las personas de un pueblo originario de diez manzanas, tres de ellas con «*»",
-      opciones: [
-        { t: "Se puede sumar" },
-        { t: "No se suma" },
-        { t: "El total queda incompleto", ok: true } ] },
-    { t: "Las «Viviendas hacinadas» de cuatro manzanas, todas con valor",
-      opciones: [
-        { t: "Se puede sumar", ok: true },
-        { t: "No se suma" },
-        { t: "El total queda incompleto" } ] },
-    { t: "El porcentaje de hogares unipersonales de dos comunas",
-      opciones: [
-        { t: "Se puede sumar" },
-        { t: "No se suma", ok: true },
-        { t: "El total queda incompleto" } ] },
-    { t: "En la ficha de Quilpué, el 24,1 % de las personas tiene 60 años o más y el 20,5 % de los hogares es unipersonal. Alguien escribe: «la proporción de personas mayores es más alta que la de hogares unipersonales». ¿Qué corresponde?",
-      opciones: [
-        { t: "Es correcto: 24,1 % es más que 20,5 %" },
-        { t: "Es correcto, porque las dos cifras son de la misma comuna" },
-        { t: "No corresponde: uno es un porcentaje de las personas y el otro, de los hogares", ok: true } ] }
+        { t: "Con la región y el país, en las líneas que tiene debajo", ok: true },
+        { t: "Con cada una de las demás comunas de la región" },
+        { t: "Con el censo anterior" } ] }
   ] }
   ]
 };
